@@ -1,5 +1,5 @@
 Polish Zone/Polska Strefa
 
-Co oferujemy
+Co ci oferujemy 
 
-Wkrótce dodane
+- Naukę programowania w batch, jeśli nie umiesz
